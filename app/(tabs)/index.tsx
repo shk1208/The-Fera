@@ -1,5 +1,5 @@
 import { Image } from 'expo-image';
-import { Platform, StyleSheet } from 'react-native';
+import { StyleSheet } from 'react-native';
 
 import { HelloWave } from '@/components/hello-wave';
 import ParallaxScrollView from '@/components/parallax-scroll-view';
@@ -24,7 +24,7 @@ export default function HomeScreen() {
       <ThemedView style={styles.stepContainer}>
         <ThemedText type="subtitle">Step 1: Make a dog profile</ThemedText>
         <ThemedText>
-          Yo what's our next assignment
+          Armoon and Shivansh
         </ThemedText>
       </ThemedView>
       <ThemedView style={styles.stepContainer}>
